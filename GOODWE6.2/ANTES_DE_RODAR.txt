@@ -1,0 +1,44 @@
+OBSERVAÇÕES APENAS PARA O GRUPO
+
+PRIMEIRO:
+Na raiz do projeto
+
+para instalar venv
+python -m venv .venv
+
+Para usar venv
+.venv\Scripts\activate
+
+# Acessar pasta
+cd .\agente_gemini\
+
+ajuda a evitar erros de instalação:
+python -m pip install -U pip setuptools
+
+muitas libs distribuem wheels e a instalação fica mais rápida/estável:
+python -m pip install -U pip setuptools wheel
+
+python -m pip install -r requirements.txt
+
+python -m pip install --upgrade pip
+python -m pip install streamlit aiohttp python-dotenv
+
+
+Para rodar o codigo todo vc vai precisar criar 3 terminais novos
+
+1-PARA RODAR O APP.py NO TERMINAL
+    vc vai criar um terminal novo, vai ecrever isso aqui:
+        cd .\GOODWE6.2\agente_gemini\
+
+
+2-PARA RODAR O alexa_app.py NO TERMINAL
+    Nesse segundo terminal vc vai escrever isso aqui:
+        cd .\GOODWE6.2\agente_gemini\ python alexa_app.py
+
+3- Agora no terceiro terminal vc vai escrever isso aqui 
+    ngrok http 5000
+
+    ai ele vai aparecer umas mensagens na mensagen "Forwarding" na frente dele
+    vc vai pegar o link https que vai estar assim 
+    https://xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx -> http://localhost:5000
+    só vai selecionar o que está atras do ->
